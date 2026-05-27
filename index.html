@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Two-Player Arcade Shooter</title>
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      background: #0d0d14;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      font-family: monospace;
+    }
+
+    canvas {
+      display: block;
+      border: 3px solid #333;
+      image-rendering: pixelated;
+    }
+
+    #controls {
+      margin-top: 14px;
+      display: flex;
+      gap: 40px;
+      color: #777;
+      font-size: 13px;
+    }
+
+    .ctrl-p1 { color: #4488ff; }
+    .ctrl-p2 { color: #ff8844; }
+  </style>
+</head>
+<body>
+  <canvas id="gameCanvas"></canvas>
+  <div id="controls">
+    <span class="ctrl-p1">P1 — WASD to move, auto-shoots</span>
+    <span class="ctrl-p2">P2 — Arrow keys to move, auto-shoots</span>
+  </div>
+  <script type="module" src="src/main.js?v=2"></script>
+</body>
+</html>
