@@ -119,7 +119,7 @@ Each source sheet should be a 4×4 grid (rows: UP · DOWN · LEFT · RIGHT; colu
 ## Credits
 
 **Design & Development**
-Jaylin Auger-LaFleur — game concept, game logic, character design, sprite artwork direction, and production
+LaFleurJ — game concept, game logic, character design, sprite artwork direction, and production
 
 **AI Assistance**
 [Claude](https://claude.ai) (Anthropic) — code architecture, audio system, and development support throughout
