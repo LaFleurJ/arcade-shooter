@@ -1,7 +1,9 @@
 ---
 
 *Created for a Claude coding workshop — Edmonton cohort, AI4Good Lab 2026.*
+
 ---
+
 # Prairie Shooter
 
 A cooperative two-player top-down arcade shooter set in the wild west. Fight through 8 increasingly difficult rooms, collect coins from defeated enemies, and spend them on upgrades between levels.
